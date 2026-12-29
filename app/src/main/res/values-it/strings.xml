@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="intro">Scegli i giochi: quando ne apri uno, scorri dal bordo sinistro dello schermo verso il centro, a circa due terzi dell\'altezza, per aprire la tendina.</string>
+    <string name="intro">Scegli i giochi: quando ne apri uno, scorri dal bordo sinistro dello schermo verso il centro, a circa un terzo dello schermo partendo dall\'alto, per aprire la tendina.</string>
     <string name="status_permissions">Non attivo: mancano i permessi necessari.</string>
     <string name="status_games">Non attivo: scegli almeno un gioco.</string>
     <string name="status_active">Attivo sui giochi selezionati.</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name" translatable="false">inGameAssistant</string>
-    <string name="intro">Choose your games: when you open one, swipe from the left edge of the screen towards the centre, about two thirds of the way down, to open the drawer.</string>
+    <string name="intro">Choose your games: when you open one, swipe from the left edge of the screen towards the centre, about a third of the way down, to open the drawer.</string>
     <string name="status_permissions">Not active: required permissions are missing.</string>
     <string name="status_games">Not active: choose at least one game.</string>
     <string name="status_active">Active on the selected games.</string>

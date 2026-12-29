@@ -91,7 +91,7 @@ class EdgeBar(
             canvas.drawRoundRect(margin, 0f, width - margin, height.toFloat(), radius, radius, paint)
         }
 
-        // Il tocco semplice mostra solo la barra; il "clic" serve ai lettori di schermo.
+        // Swipe e tocco passano dal detector; performClick serve ai lettori di schermo.
         @SuppressLint("ClickableViewAccessibility")
         override fun onTouchEvent(event: MotionEvent): Boolean {
             when (event.actionMasked) {
