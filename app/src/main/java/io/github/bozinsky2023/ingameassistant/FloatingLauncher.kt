@@ -17,7 +17,12 @@ class FloatingLauncher(private val context: Context) {
     /** Restituisce false se l'app non si può aprire in nessun modo. */
     fun launch(packageName: String, bounds: Box): Boolean {
         val intent = context.packageManager.getLaunchIntentForPackage(packageName) ?: return false
-        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_MULTIPLE_TASK)
+        // CLEAR_TASK: se l'app è già aperta a schermo intero, Android riusa quel task e ignora
+        // le opzioni di finestra. Ripartire da un task nuovo le applica davvero.
+        intent.addFlags(
+            Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_MULTIPLE_TASK or
+                Intent.FLAG_ACTIVITY_CLEAR_TASK,
+        )
         val plain = Intent(intent)
         val spec = LaunchSpec.forManufacturer(Build.MANUFACTURER)
         intent.putExtra("android.intent.extra.WINDOWING_MODE", spec.windowingMode)
