@@ -13,7 +13,7 @@
 ## Global Constraints
 - minSdk = targetSdk = compileSdk = 36; package `io.github.bozinsky2023.ingameassistant`.
 - Barra 15 × 180 dp, centro a 1/3 dall'alto.
-- Testi in italiano; nessuna dipendenza runtime oltre alla stdlib.
+- Testi in italiano e inglese; nessuna dipendenza runtime oltre alla stdlib.
 - Nessuna chiave o password nella repository.
 
 ## Review Focus

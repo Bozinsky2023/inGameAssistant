@@ -16,7 +16,7 @@ Il modello è Game Turbo di HyperOS, **senza** interventi sulle prestazioni.
 Ottimizzazioni di gioco, Shizuku o root, Android precedenti al 16, pubblicazione sul Play Store, riordino manuale delle preferite.
 
 ## Vincoli
-- Kotlin, minSdk/targetSdk 36, interfaccia in italiano, nessuna libreria nell'APK oltre alla stdlib di Kotlin.
+- Kotlin, minSdk/targetSdk 36, interfaccia in italiano e inglese, nessuna libreria nell'APK oltre alla stdlib di Kotlin.
 - La chiave di firma resta sul PC, fuori dalla repository pubblica.
 - Marche da coprire: Nothing, Honor, Vivo, Samsung, Pixel, OnePlus, Redmi.
 
