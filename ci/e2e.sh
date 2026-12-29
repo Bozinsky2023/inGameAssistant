@@ -38,7 +38,8 @@ wait_frame() { # wait_frame TITLE shown|gone
   local f
   for _ in $(seq 20); do
     f=$(frame "$1")
-    if [ "$2" = shown ] && [ -n "$f" ]; then echo "$f"; return 0; fi
+    # A window that was just added has an empty frame until its first layout.
+    if [ "$2" = shown ] && [ -n "$f" ] && [ "$f" != "0 0 0 0" ]; then echo "$f"; return 0; fi
     if [ "$2" = gone ] && [ -z "$f" ]; then return 0; fi
     sleep 1
   done
@@ -77,7 +78,12 @@ open_drawer() { # with the game in front
   f=$(wait_frame inGameAssistant:bar shown) || return 1
   read -r _ t _ b <<< "$f"; y=$(((t + b) / 2))
   sh_ input swipe 5 $y 400 $y 200
-  wait_frame inGameAssistant:drawer shown > /dev/null
+  wait_frame inGameAssistant:drawer shown > /dev/null && return 0
+  note "     drawer not opened by a swipe at y=$y, bar [$f] now [$(frame inGameAssistant:bar)], $(state)"
+  return 1
+}
+state() { # what the device is showing
+  echo "$(sh_ dumpsys window displays | tr -d '\r' | grep -oE 'cur=[0-9x]+|mCurrentFocus=.*|mFocusedApp=.*|mRotation=[A-Z0-9_]+|mUserRotation(Mode)?=[A-Z0-9_]+' | sort -u | cut -c1-110 | xargs) user_rotation=$(sh_ settings get system user_rotation | tr -d '\r') accelerometer=$(sh_ settings get system accelerometer_rotation | tr -d '\r')"
 }
 
 wait_boot
@@ -159,8 +165,10 @@ f=$(wait_frame inGameAssistant:bar gone) && r=ok || r=no; check "bar leaves with
 
 sh_ settings put system user_rotation 1
 start "$GAME"; sleep 4
+note "INFO landscape: $(state)"
 f=$(wait_frame inGameAssistant:bar shown); e=$(expected "$H" "$W")
 [ "$f" = "$e" ] && r=ok || r=no; check "bar in landscape" $r "[$f] expected [$e]"
-open_drawer && r=ok || r=no; check "drawer in landscape" $r "$(frame inGameAssistant:drawer)"
+open_drawer; f=$(frame inGameAssistant:drawer)
+[ "$f" = "0 0 $H $W" ] && r=ok || r=no; check "drawer in landscape" $r "[$f] expected [0 0 $H $W]"
 n=$(adb logcat -d -s AndroidRuntime:E | grep -c "Process: $APP"); [ "$n" = 0 ] && r=ok || r=no; check "no crash" $r
 finish
