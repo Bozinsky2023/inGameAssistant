@@ -33,7 +33,7 @@
 - `AppLists.recents(events, exclude, launchable, limit)`, `AppLists.toggle(list, pkg)`, `AppLists.installedOnly(list, launchable)`
 - `LaunchSpec.forManufacturer(name): LaunchSpec(windowingMode, useBounds, booleanExtras)`
 
-- [ ] Test, implementazione, `gradle testDebugUnitTest` verde, commit
+- [x] Test, implementazione, `gradle testDebugUnitTest` verde, commit
 
 ### Task 2: Servizio, barra, tendina, lancio
 **Files:** `AssistantService.kt`, `BootReceiver.kt`, `EdgeBar.kt`, `Drawer.kt`, `FloatingLauncher.kt`, `AppCatalog.kt`, `Prefs.kt`, `UsageReader.kt`, risorse
