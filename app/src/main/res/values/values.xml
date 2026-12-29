@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bar">#B3FFFFFF</color>
+    <color name="scrim">#66000000</color>
+    <color name="panel">#F0202124</color>
+    <color name="panel_text">#FFE8EAED</color>
+    <color name="panel_line">#4DFFFFFF</color>
+    <color name="accent">#FF1B6EF3</color>
+    <color name="chosen">#4D1B6EF3</color>
+    <dimen name="app_icon">48dp</dimen>
+    <dimen name="panel_width">76dp</dimen>
+    <bool name="light_bars">true</bool>
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/light_bars</item>
+    </style>
+</resources>

@@ -37,11 +37,11 @@
 
 ### Task 2: Servizio, barra, tendina, lancio
 **Files:** `AssistantService.kt`, `BootReceiver.kt`, `EdgeBar.kt`, `Drawer.kt`, `FloatingLauncher.kt`, `AppCatalog.kt`, `Prefs.kt`, `UsageReader.kt`, risorse
-- [ ] Implementazione, `gradle assembleDebug` riuscito, lint senza errori, commit
+- [x] Implementazione, `gradle assembleDebug` riuscito, lint senza errori, commit
 
 ### Task 3: Menù
 **Files:** `MainActivity.kt`, `Permissions.kt`, layout
-- [ ] Autorizzazioni, elenco giochi, "Mostra tutte le app"; build e lint verdi; commit
+- [x] Autorizzazioni, elenco giochi, "Mostra tutte le app"; build e lint verdi; commit
 
 ### Task 4: Prova su emulatore in GitHub Actions
 **Files:** `.github/workflows/test.yml`, `ci/e2e.sh`
