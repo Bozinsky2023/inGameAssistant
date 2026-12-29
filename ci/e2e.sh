@@ -77,7 +77,7 @@ open_drawer() { # with the game in front
   local f y
   f=$(wait_frame inGameAssistant:bar shown) || return 1
   read -r _ t _ b <<< "$f"; y=$(((t + b) / 2))
-  sh_ input swipe 5 $y 400 $y 200
+  sh_ input swipe 20 $y 400 $y 200
   wait_frame inGameAssistant:drawer shown > /dev/null && return 0
   note "     drawer not opened by a swipe at y=$y, bar [$f] now [$(frame inGameAssistant:bar)], $(state)"
   return 1
@@ -163,6 +163,7 @@ p=$(prefs | grep -o 'favorites">[^<]*'); [ "$p" = "favorites\">$FAV,$NEW" ] && r
 home
 f=$(wait_frame inGameAssistant:bar gone) && r=ok || r=no; check "bar leaves with the game" $r "$f"
 
+sh_ settings put system accelerometer_rotation 0
 sh_ settings put system user_rotation 1
 start "$GAME"; sleep 4
 note "INFO landscape: $(state)"
