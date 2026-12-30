@@ -46,6 +46,7 @@ Dopo un riavvio del telefono o un aggiornamento dell'app, l'assistente riparte d
 - **L'app si apre a schermo intero.** Succede dove il sistema non consente le finestre fluttuanti. Il menù iniziale dice se il telefono ne dichiara il supporto; se non lo fa, prova **Attiva finestre a forma libera** nelle Opzioni sviluppatore.
 - **La barra non compare in un gioco.** Un gioco può nascondere le finestre sovrapposte, e in quel caso l'assistente non può farci nulla.
 - **L'assistente smette di funzionare.** Alcune marche chiudono le app in background: concedi **Batteria senza limitazioni**.
+- **Nothing** usa la propria Vista pop-up: dimensioni, posizione e barra della finestra (riduci, trascina, chiudi) le decide Nothing OS. La barra di stato dovrebbe restare nascosta sopra il gioco, ma non è ancora stato provato su un telefono.
 - **Vivo e iQOO** usano un sistema proprio per le finestre. I valori necessari vengono da un progetto open source e non sono stati provati.
 - **Le recenti** sono ricostruite dalle app aperte nelle ultime 24 ore, al massimo 8: Android non condivide l'elenco vero.
 
@@ -128,6 +129,7 @@ The assistant restarts by itself after the phone reboots or the app is updated.
 - **The app opens in full screen.** This happens where the system does not allow floating windows. The main screen says whether your phone reports support; if it does not, try **Enable freeform windows** in Developer options.
 - **The bar does not appear in a game.** A game can hide overlay windows, and the assistant cannot work around that.
 - **The assistant stops working.** Some brands close background apps: allow **Unrestricted battery**.
+- **Nothing** uses its own Pop-up View: Nothing OS decides the window's size, position and top bar (minimise, drag, close). The status bar should stay hidden over the game, but this has not been tried on a phone yet.
 - **Vivo and iQOO** have their own window system. The values it needs come from an open source project and are untested.
 - **Recent apps** are rebuilt from the apps opened in the last 24 hours, up to 8: Android does not share the real list.
 

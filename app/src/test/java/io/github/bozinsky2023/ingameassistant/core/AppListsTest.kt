@@ -38,8 +38,14 @@ class AppListsTest {
 
 class LaunchSpecTest {
     @Test fun standardFreeformForMostBrands() {
-        for (m in listOf("samsung", "Google", "HONOR", "Nothing", "OnePlus", "Xiaomi", "")) {
+        for (m in listOf("samsung", "Google", "HONOR", "OnePlus", "Xiaomi", "")) {
             assertEquals(LaunchSpec(5, true, emptyList()), LaunchSpec.forManufacturer(m))
+        }
+    }
+
+    @Test fun nothingUsesItsOwnPopUpView() {
+        for (m in listOf("Nothing", "NOTHING", "nothing")) {
+            assertEquals(LaunchSpec(102, false, emptyList()), LaunchSpec.forManufacturer(m))
         }
     }
 

@@ -50,9 +50,10 @@ class FloatingLauncher(private val context: Context) {
     }
 
     companion object {
-        /** Vero se il telefono dichiara di saper aprire le app in finestra. */
+        /** Vero se il telefono dichiara di saper aprire le app in finestra, o se è un Nothing. */
         fun isDeclared(context: Context): Boolean =
-            context.packageManager.hasSystemFeature("android.software.freeform_window_management") ||
+            LaunchSpec.forManufacturer(Build.MANUFACTURER) == LaunchSpec.NOTHING ||
+                context.packageManager.hasSystemFeature("android.software.freeform_window_management") ||
                 try {
                     Settings.Global.getInt(context.contentResolver, "enable_freeform_support", 0) != 0
                 } catch (_: SecurityException) {
