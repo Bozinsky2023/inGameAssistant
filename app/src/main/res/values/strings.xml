@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">inGameAssistant</string>
+    <string name="intro">Choose your games: when you open one, swipe from the left edge of the screen towards the centre, about a third of the way down, to open the drawer.</string>
+    <string name="status_permissions">Not active: required permissions are missing.</string>
+    <string name="status_games">Not active: choose at least one game.</string>
+    <string name="status_active">Active on the selected games.</string>
+    <string name="permissions">Permissions</string>
+    <string name="overlay_title">Display over other apps</string>
+    <string name="overlay_text">Required for the bar and the drawer.</string>
+    <string name="usage_title">Usage access</string>
+    <string name="usage_text">Required to know when you open a game and to list recent apps. The data stays on your phone.</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_text">Optional: shows when the assistant is active.</string>
+    <string name="battery_title">Unrestricted battery</string>
+    <string name="battery_text">Optional: keeps the phone from closing the assistant.</string>
+    <string name="grant">Allow</string>
+    <string name="grant_description">Allow: %1$s</string>
+    <string name="granted">Allowed</string>
+    <string name="restricted">If a permission is blocked or greyed out: open App info, tap the menu at the top right and choose “Allow restricted settings”, then try again.</string>
+    <string name="app_info">App info</string>
+    <string name="floating_yes">This phone reports support for floating windows.</string>
+    <string name="floating_no">This phone does not report support for floating windows: apps may open in full screen. In Developer options, look for “Enable freeform windows”.</string>
+    <string name="games">Games</string>
+    <string name="show_all">Show all apps</string>
+    <string name="loading">Loading…</string>
+    <string name="no_games">No games found. Turn on “Show all apps” to choose from the full list.</string>
+    <string name="bar_description">Open the inGameAssistant drawer</string>
+    <string name="add_favorites">Choose favourite apps</string>
+    <string name="grid_title">Tap the apps to keep in the drawer</string>
+    <string name="favorite_state">Favourite</string>
+    <string name="launch_failed">Unable to open this app</string>
+    <string name="channel_name">Assistant active</string>
+    <string name="notification_title">inGameAssistant is active</string>
+    <string name="notification_text">The bar appears in the selected games.</string>
+</resources>
