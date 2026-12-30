@@ -11,7 +11,7 @@ data class LaunchSpec(val windowingMode: Int, val useBounds: Boolean, val boolea
 
         /**
          * Vista pop-up di Nothing OS. Con la modalità 5 Android tiene visibile la barra di stato
-         * finché la finestra è aperta; questa non rientra in quel controllo. Da provare sul telefono.
+         * finché la finestra è aperta; questa non rientra in quel controllo.
          */
         val NOTHING = LaunchSpec(102, false, emptyList())
 

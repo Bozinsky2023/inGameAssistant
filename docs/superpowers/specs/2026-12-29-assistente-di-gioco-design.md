@@ -31,7 +31,7 @@ Ottimizzazioni di gioco, Shizuku o root, Android precedenti al 16, pubblicazione
 - **Barra:** finestra overlay trasparente, con esclusione dal gesto Indietro (180 dp; Android limita l'area esclusa per bordo).
 - **Recenti:** Android non condivide l'elenco reale. Si ricostruisce dalle app aperte nelle ultime 24 ore, tolti gioco, launcher, inGameAssistant e preferite.
 - **Nothing:** usa la modalità 102 (Vista pop-up di Nothing OS), senza bounds: dimensioni e posizione le decide il sistema.
-  - **Perché:** con la modalità standard (5) Android 16 forza la barra di stato visibile finché c'è una finestra (`DisplayPolicy.updateSystemBarsLw`, `InsetsPolicy.updateSystemBars`) e un'app non può impedirlo. La 102 non rientra in quel controllo, quindi dovrebbe valere la richiesta del gioco di nasconderla. È una deduzione dal codice AOSP: su Nothing OS va provata.
+  - **Perché:** con la modalità standard (5) Android 16 forza la barra di stato visibile finché c'è una finestra (`DisplayPolicy.updateSystemBarsLw`, `InsetsPolicy.updateSystemBars`) e un'app non può impedirlo. La 102 non rientra in quel controllo, quindi dovrebbe valere la richiesta del gioco di nasconderla. Dedotto dal codice AOSP e confermato dall'utente con una prova su un telefono Nothing (30/12/2026).
   - **Fonte del valore:** il progetto pubblico Itscrazyshivam/my_smart_sidebar, senza licenza: usata l'informazione, non il codice.
   - **Rischio:** secondo quel progetto un'app già aperta in background può restare invisibile. `CLEAR_TASK`, già presente, dovrebbe evitarlo. Se non basta, serve `setSourceInfo`, un'API nascosta.
   - **Scartati:** striscia nera sopra la barra (permesso di accessibilità, copre il gioco); Shizuku.
